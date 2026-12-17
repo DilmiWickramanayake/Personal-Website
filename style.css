@@ -1,0 +1,85 @@
+.header{
+    position: fixed;
+    top: 0;
+    width: 2000px;
+    height: 30px;
+    padding: 24px 50px;
+    background-color: rgb(48, 47, 47);
+    box-sizing: border-box;
+    margin-left: -8px;
+}
+
+.name-text{
+    top: 0px;
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    position: fixed;
+    left: 0;
+    margin-left: 10px;
+    z-index: 3;
+    color: white;
+    cursor: pointer;
+}
+
+.github-image{
+    top: 7px;
+    width: 30px;
+    position: fixed;
+    right: 0;
+    margin-right: 40px;
+    z-index: 2;
+    filter: brightness(0) invert(1);
+    cursor: pointer;
+}
+
+.linkedin-image{
+    top: 7px;
+    width: 30px;
+    border-radius: 7px;
+    position: fixed;
+    right: 0;
+    margin-right: 90px;
+    z-index: 3;
+    filter: brightness(1) invert(2);
+    cursor: pointer;
+}
+
+.timeline-image{
+    top: 5px;
+    width: 35px;
+    position: fixed;
+    right: 0;
+    margin-right: 140px;
+    z-index: 3;
+    filter: brightness(1) invert(2);
+    cursor: pointer;
+}
+
+.project-text{
+    top: 0px;
+    margin-top: 10px;
+    width: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    position: fixed;
+    right: 0;
+    margin-right: 230px;
+    z-index: 3;
+    color: white;
+    cursor: pointer;
+}
+
+.resume-text{
+    top: 0px;
+    margin-top: 10px;
+    width: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    position: fixed;
+    right: 0;
+    margin-right: 320px;
+    z-index: 3;
+    color: white;
+    cursor: pointer;
+}
