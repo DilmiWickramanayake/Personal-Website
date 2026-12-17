@@ -31,6 +31,16 @@
     z-index: 2;
     filter: brightness(0) invert(1);
     cursor: pointer;
+    transition: transform 0.3s ease;
+
+}
+
+.github-image:hover{
+    transform: scale(1.1);
+}
+
+.github-image.clicked {
+  transform: scale(1.2) rotate(5deg);
 }
 
 .linkedin-image{
@@ -43,6 +53,15 @@
     z-index: 3;
     filter: brightness(1) invert(2);
     cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.linkedin-image:hover{
+    transform: scale(1.1);
+}
+
+.linkedin-image.clicked {
+  transform: scale(1.2) rotate(5deg);
 }
 
 .timeline-image{
@@ -54,7 +73,17 @@
     z-index: 3;
     filter: brightness(1) invert(2);
     cursor: pointer;
+    transition: transform 0.3s ease;
 }
+
+.timeline-image:hover{
+    transform: scale(1.1);
+}
+
+.timeline-image.clicked {
+  transform: scale(1.2) rotate(5deg);
+}
+
 
 .project-text{
     top: 0px;
@@ -68,6 +97,11 @@
     z-index: 3;
     color: white;
     cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-text:hover{
+    transform: scale(1.1);
 }
 
 .resume-text{
@@ -82,4 +116,9 @@
     z-index: 3;
     color: white;
     cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.resume-text:hover{
+    transform: scale(1.1);
 }

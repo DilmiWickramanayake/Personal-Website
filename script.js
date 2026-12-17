@@ -1,6 +1,7 @@
  const github = document.getElementById("githubLogo");
 
   github.addEventListener("click", () => {
+    github.classList.toggle('clicked');
     window.location.href = "https://github.com/DilmiWickramanayake";
   });
   github.addEventListener("mouseenter", () => {
@@ -14,7 +15,9 @@
 const linkedin = document.getElementById("linkedinLogo");
 
 linkedin.addEventListener("click", () => {
+    linkedin.classList.toggle('clicked');
     window.location.href = "https://www.linkedin.com/in/dilmi-wickramanayake-b2a9882a8/";
+
 })
 
  linkedin.addEventListener("mouseenter", () => {
@@ -29,6 +32,7 @@ linkedin.addEventListener("click", () => {
 const timeline = document.getElementById("timelineLogo");
 
 timeline.addEventListener("click", () => {
+  timeline.classList.toggle('clicked');
     window.location.href = "";
 })
 
