@@ -71,3 +71,20 @@ resume.addEventListener("click", () => {
   resume.addEventListener("mouseleave", () => {
     resume.style.color = "white";
 });
+
+const imageCard = document.getElementById("imageCard");
+const profileImage = document.getElementById("profileImage");
+
+let isOriginal = true;
+imageCard.addEventListener("click", () => {
+  if(isOriginal){
+    profileImage.src = "images/linkedinpfp2.jpg";
+  }
+  else{
+    profileImage.src = "images/linkedinpfp.jpg";
+  }
+  isOriginal = !isOriginal;
+  
+  imageCard.classList.toggle('clicked');
+  
+})

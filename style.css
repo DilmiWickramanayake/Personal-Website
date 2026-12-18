@@ -122,3 +122,49 @@
 .resume-text:hover{
     transform: scale(1.1);
 }
+
+.image-card{
+    top: 200px;
+    height: 300px;
+    width: 270px;
+    background-color:white;
+    position: fixed;
+    right: 0;
+    margin-right: 200px;
+    border: 1px solid black;
+    border-radius: 15px;
+    filter: drop-shadow(0px 10px 20px rgba(0, 0, 0, 0.25));
+    transition: transform 0.6s ease;
+    cursor: pointer;
+
+}
+
+.image-card:hover{
+    transform: scale(1.1);
+}
+
+.image-card.clicked {
+  transform: scale(1.2) rotate(5deg) rotateY(180deg) scaleX(-1);
+
+}
+
+.profile-image{
+    top: 0px;
+    height: 300px;
+    width: 270px;
+    border-radius: 15px;
+    position: fixed;
+    right: 0;
+}
+
+.hobby-image{
+    top: 0px;
+    height: 300px;
+    width: 270px;
+    border-radius: 15px;
+    right: 0;
+}
+
+
+
+
