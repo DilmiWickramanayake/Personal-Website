@@ -48,10 +48,6 @@ timeline.addEventListener("click", () => {
 
 const projects = document.getElementById("projects");
 
-projects.addEventListener("click", () => {
-    window.location.href = "";
-})
-
  projects.addEventListener("mouseenter", () => {
     projects.style.color = "black";
   });
