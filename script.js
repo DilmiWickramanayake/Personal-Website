@@ -94,10 +94,10 @@ imageCard.addEventListener("click", () => {
   const ctx = canvas.getContext('2d');
 
   let width, height, nodes;
-  const NODE_COUNT = 380;       
+  const NODE_COUNT = 400;       
   const MAX_DISTANCE = 150;    
   const SPEED = 0.6;            
-  const COLOR = '167, 199, 231'; 
+  const COLOR = '65, 105, 225'; 
 
   const mouse = { x: null, y: null, radius: 180 };
   window.addEventListener('mousemove', (e) => {
